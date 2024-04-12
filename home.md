@@ -1,2 +1,2 @@
-Welcome to the contentdm_maps wiki!
-🚧🚧🚧🏗🏗🏗👷‍♀️👷‍♀️👷‍♀️👷‍♂️👷‍♂️👷‍♂️
+Welcome to the contentdm_maps wiki!  
+🚧 🚧 🚧
