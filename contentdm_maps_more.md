@@ -22,8 +22,6 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
 see also schema annotations
 XML MAPs with file name `_[map name]-dd.xml` have not yet been updated to function with the workflow described here.
 
-
-
 #### XML MAP document structure
 contentdm_maps metadata guidance documents may be divided into sections to provide customized guidance for a variety of categories of resource. (...gotta be the same Cdm object type...)
 

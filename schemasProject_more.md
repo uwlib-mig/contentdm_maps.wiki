@@ -19,7 +19,7 @@ The schemasProject and contentdm_maps repositories must be placed within the sam
 2. A match on `co` and `dd`
 3. A match on `dd`
 
-#### `co`
+#### attribute `co`
 - Assign content for describing metadata-creation for a particular type of CONTENTdm object
 - Multiple, space-separated values may be assigned
 
@@ -29,16 +29,16 @@ The schemasProject and contentdm_maps repositories must be placed within the sam
 | no | For describing metadata-creation for standalone items |
 | object | For describing metadata-creation for compound objects |
 | item | For describing metadata-creation for compound-object items |
-| agnostic | ⚠ Do not use ⚠ unclear past usage; not used in current HTML MAP publishing workflow |
+| agnostic | ⚠ Do not use; not used in current HTML MAP publishing workflow |
 
 See also definition of `xs:simpleType name="cdm_object_type_type` in [schemasProject/xsd/properties_files.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/properties_files.xsd)
 
-#### `dd`
+#### attribute `dd`
 - Assign content for describing metadata creation for a particular collection
 - Multiple, space-separated values may be assigned
 - Allowable options are enumerated in [schemasProject/xsd/coll_alias.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/coll_alias.xsd)
 
-#### `genre_form`
+#### attribute `genre_form`
 - Assign content for describing metadata creation for a particular category/genre/form of resource
 - Multiple, space-separated values may be assigned
 - Allowable options are enumerated in [schemasProject/xsd/genre_form.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/genre_form.xsd)
