@@ -1,5 +1,5 @@
 # more notes: schemasProject
-🚧 DRAFT DOCUMENTATION 🚧
+🚧🚧🚧
 
 The schemasProject and contentdm_maps repositories must be placed within the same directory in your filesystem.
 ```
