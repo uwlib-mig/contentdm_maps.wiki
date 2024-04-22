@@ -124,7 +124,7 @@ include_for_co_items
 *This stylesheet processes a completed XML MAP document, along with included schemasProject/properties-files data, to output and publish an HTML MAP metadata guidance document in the main branch html/ directory of the contentdm_maps repository using [GitHub pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).*
 
 - This stylesheet includes 
-    - xsl/functions.xsl
+    - [xsl/functions.xsl](https://github.com/uwlib-mig/contentdm_maps/blob/main/xsl/functions.xsl)
     - https://uwlib-cams.github.io/webviews/xsl/CC0-footer.xsl
     - https://uwlib-cams.github.io/webviews/xsl/index-backlink.xsl
 - Configure transformation scenario for xsl/cdm_aliases_to_schema.xsl in Oxygen 'Edit scenario' as follows:

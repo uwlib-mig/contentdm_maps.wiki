@@ -36,6 +36,7 @@
 - Assign content for describing metadata creation for a particular collection
 - Multiple, space-separated values may be assigned
 - Allowable options are enumerated in [schemasProject/xsd/coll_alias.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/coll_alias.xsd)
+- The attribute name 'dd' comes from a previous convention of referring to metadata-creation guidance documents as 'data dictionaries'
 
 ### attribute `genre_form`
 - Assign content for describing metadata creation for a particular category/genre/form of resource
@@ -44,7 +45,7 @@
 - Allowable values are the same as for contentdm_maps/xml/ XML MAP files genre_form element
 
 ## py/retrieve_collections.py + xsl/cdm_aliases_to_schema.xsl
-*Retrieve a list of CONTENTdm collection aliases for use in validating attribute values in XML MAP files and properties-files. This data will need to be updated periodically.*
+*Retrieve a list of CONTENTdm collection aliases for use in validating attribute values in XML MAP files (see XML MAPs cdmm:xml_map/cdmm:coll_alias) and properties-files (see properties-files *//@dd). This data will need to be updated periodically.*
 - Use `retrieve_collections.py` to create a list of all existing CONTENTdm collection names/collection aliases, output as JSON.
 - Use `cdm_aliases_to_schema.xsl` to process this JSON data, moving all current collection aliases into `coll_alias.xsd`.
 - Configure transformation scenario for xsl/cdm_aliases_to_schema.xsl in Oxygen 'Edit scenario' as follows:
@@ -54,4 +55,4 @@
 
 ## xsd/properties_extensions.xsd + properties-files validation errors
 - You may experience validation issues with properties-files content defined by elements in this .xsd file.
-- The properties-files elements defined here are not currently used in contentdm_maps transformation code to create metadata guidance documents, but as of writing these elements/data have not been removed from properties-files.
+- The properties-files elements defined here are not currently used in contentdm_maps transformation code to create metadata guidance documents, but as of writing this legacy data has been retained in properties-files.
