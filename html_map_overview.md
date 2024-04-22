@@ -2,13 +2,13 @@
 🚧🚧🚧
 
 ### File names
-- **XML MAP source documents** use the CONTENTdm collection's alias\* as the file name. 
-- **HTML MAPs** use the CONTENTdm collection's alias\* as the file name.
-- *A `temp_alias_NNN` value may be assigned in the event that a CONTENTdm alias cannot be assigned.*  
+- **XML MAP source documents** use the CONTENTdm collection's alias\* as the file name
+- **HTML MAPs** use the CONTENTdm collection's alias\* as the file name
+- A `temp_alias_NNN` value may be assigned in the event that a CONTENTdm alias cannot be assigned
 - ***Use caution** when assigning a temp alias that you do not assign a value already in use for another collection!*  
 
-> \* *For further information about collection aliases in CONTENTdm see OCLC online documentation > [Collections](https://help.oclc.org/Metadata_Services/CONTENTdm/CONTENTdm_Administration/Server_Administration/010Collections)  
-> \* *For a list of collection aliases see [json/collection_list.json](https://github.com/uwlib-mig/schemasProject/blob/main/json/collection_list.json)*  
+- \* *For further information about collection aliases in CONTENTdm see OCLC online documentation > [Collections](https://help.oclc.org/Metadata_Services/CONTENTdm/CONTENTdm_Administration/Server_Administration/010Collections)  
+- \* *For a list of collection aliases see [json/collection_list.json](https://github.com/uwlib-mig/schemasProject/blob/main/json/collection_list.json)*  
 
 ## HTML ids
 
@@ -21,7 +21,7 @@
 | concat(cdmm:genre_form, '-', cdmm:cdm_object_type, '-guidance') | guidance sections organized by category, each category having a distinct combination of genre/form and CONTENTdm object type | See [notes](#notes) |
 | config | Field configuration details section | |
 
-### Detailed information
+### Guidance for each field
 | HTML id value, or XPath construction | page content | notes |
 |---|---|---|
 | concat($uid, '-config') | configuration details for property with a given `uid` | See schemasProject/properties-files/ **property/uid** |

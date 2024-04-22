@@ -24,24 +24,25 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
 2. Have the same CONTENTdm object type, either:
     - standalone items
     - compound objects, including both compound object (or containers) and the compound-object items (files) which each contains
-3. Depending on the number of sections and the type of CONTENTdm objects to be used for a given category of resources, may also include:
-    - Indication of properties, if any, which will *not* be used to describe objects
-    - In the case of CONTENTdm [compound objects](https://help.oclc.org/Metadata_Services/CONTENTdm/Compound_objects):
-        - Indication of properties, if any, which will *not* be used to describe compound objects
-        - Indication of properties which *will* be used to describe compound-object items
 
-#### `genre_form`
-- For each category represented in the MAP, select, or add and use, an enumeration from schemasProject/xsd/genre_form.xsd
-- The enumerations in schemasProject/xsd/genre_form.xsd constrain allowable values in contentdm_maps/xml/ XML MAP file `genre_form` elements, and also in properties_files/ XML property file `@genre_form` attributes
-- Note that while metadata-creation documents may categorize resources in a collection by very broad or uncontrolled genre/form terms such as 'text', metadata creators may use fields such as [genreFormLcgft](https://github.com/uwlib-mig/schemasProject/blob/main/properties-files/genreFormLcgft.xml) to assign more specific, controlled terms for search and discovery.
+*Depending on the number of sections and the type of CONTENTdm objects to be used for a given category of resources, section specifications may also include:*
 
-#### `cdm_object_type`
+- Indication of properties, if any, which will *not* be used to describe objects
+- In the case of CONTENTdm [compound objects](https://help.oclc.org/Metadata_Services/CONTENTdm/Compound_objects):
+    - Indication of properties, if any, which will *not* be used to describe compound objects
+    - Indication of properties which *will* be used to describe compound-object items
+
+#### genre_form
+- For each category of objects in the collection for which metadata-creation should follow the same basic guidelines, select, or add and use, an enumeration from schemasProject/xsd/genre_form.xsd (a MAP may only have one section)
+- The enumerations in schemasProject/xsd/genre_form.xsd constrain allowable values in contentdm_maps/xml/ XML MAP file `genre_form` elements, and also in schemasProject/[properties_files](https://github.com/uwlib-mig/schemasProject/tree/main/properties-files)/ XML property file `@genre_form` attributes
+- MAP sections categorize groups of resources in a collection using sometimes broad or uncontrolled genre/form terms such as 'text'; collection metadata creators may use fields such as [genreFormLcgft](https://github.com/uwlib-mig/schemasProject/blob/main/properties-files/genreFormLcgft.xml) to assign more specific, controlled terms to individual objects for search and discovery.
+
+#### cdm_object_type
 - For each category represented in the MAP, indicate whether resources will be presented as compound objects (use value 'compound_object') or standalone items (use value 'standalone_item')
-- Allowable values are here are fewer than for `@co` attributes in properties-files (...)
 
-##### For sections with `cdm_object_type` = `standalone_item`
+##### For sections with cdm_object_type = standalone_item
 
-`exclude_for_genre_form`  
+exclude_for_genre_form  
 - Select, if any, properties which ***will not*** be used to describe this category, as in the following examples:
     - In MAPs with only one category, all properties have been selected for use with all resources and this element will not be needed
     - In maps with multiple categories, some properties may be needed for only some categories
@@ -52,9 +53,9 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
 
-##### For sections with `cdm_object_type` = `compound_object`
+##### For sections with cdm_object_type = compound_object
 
-`exclude_for_co`  
+exclude_for_co  
 - Select, if any, properties which ***will not*** be used to describe compound objects in this category
 - Specify by 'p-number'
 - Order does not matter
@@ -63,7 +64,7 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
 
-`include_for_co_item`  
+include_for_co_item  
 - Select the properties which ***will*** be used to describe the compound-object items in this category
 - Specify by 'p-number'
 - Order does not matter
