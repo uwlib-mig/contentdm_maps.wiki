@@ -50,9 +50,8 @@ exclude_for_genre_form
 - Select, if any, properties which ***will not*** be used to describe this category
     - In MAPs with only one category where properties have been selected for use with all resources, this element will not be needed
     - In maps with multiple categories, some properties may be needed for only some categories
-- Specify by 'p-number'
-- Order does not matter
-- Validated by regex
+- Specify by 'p-number' - see schemasProject/properties-files > schemas:property/schemas:uid
+- Validation:
     - Required prefix for each p-number: '^'
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
@@ -65,9 +64,9 @@ exclude_for_co
 ```
 
 - Select, if any, properties which ***will not*** be used to describe compound objects in this category
-- Specify by 'p-number'
+- Specify by 'p-number' - see schemasProject/properties-files > schemas:property/schemas:uid
 - Order does not matter
-- Validated by regex
+- Validation:
     - Required prefix for each p-number: '^'
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
@@ -78,9 +77,8 @@ include_for_co_items
 ```
 
 - Select the properties which ***will*** be used to describe the compound-object items in this category
-- Specify by 'p-number'
-- Order does not matter
-- Validated by regex
+- Specify by 'p-number' - see schemasProject/properties-files > schemas:property/schemas:uid
+- Validation:
     - Required prefix for each p-number: '^'
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
