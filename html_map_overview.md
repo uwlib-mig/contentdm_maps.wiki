@@ -11,21 +11,22 @@
 > \* *For a list of collection aliases see [json/collection_list.json](https://github.com/uwlib-mig/schemasProject/blob/main/json/collection_list.json)*  
 
 ## HTML ids
+
 ### Page sections
 | HTML id value or XPath construction | page content | notes |
 |---|---|---|
 | top | Map title and top-of-page content | |
 | toc | Table of contents | |
 | all-list | Combined property list | |
-| concat(cdmm:genre_form, '-', cdmm:cdm_object_type, '-guidance') | guidance sections organized by category, each category having a distinct combination of genre/form and CONTENTdm object type | See [notes](#notes) 1, 2 |
+| concat(cdmm:genre_form, '-', cdmm:cdm_object_type, '-guidance') | guidance sections organized by category, each category having a distinct combination of genre/form and CONTENTdm object type | See [notes](#notes) |
 | config | Field configuration details section | |
 
 ### Detailed information
 | HTML id value, or XPath construction | page content | notes |
 |---|---|---|
 | concat($uid, '-config') | configuration details for property with a given `uid` | See schemasProject/properties-files/ **property/uid** |
-| concat($uid, '-', cdmm:genre_form, '-', cdmm:cdm_object_type, '-guidance') | field metadata-creation guidance for compound objects or standalone items of a given genre/form | See [schemasProject_more](schemasProject_more) for information about genre/form and object-type options |
-|  concat($uid, '-', cdmm:genre_form, '-co_item-guidance') | field metadata-creation guidance for compound-object items\* of a given genre/form\*\* | See [schemasProject_more](schemasProject_more) for information about genre/form and object-type options |
+| concat($uid, '-', cdmm:genre_form, '-', cdmm:cdm_object_type, '-guidance') | field metadata-creation guidance for compound objects or standalone items of a given genre/form | See [notes](#notes) |
+|  concat($uid, '-', cdmm:genre_form, '-co_item-guidance') | field metadata-creation guidance for compound-object items of a given genre/form | See [notes](#notes) |
 
 ### Notes
 1. For additional information about cdmm:genre_form see:
