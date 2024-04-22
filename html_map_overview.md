@@ -32,7 +32,6 @@
 1. For additional information about cdmm:genre_form see:
     - Element definition in schemas_project/xsd/[genre_form.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/genre_form.xsd) as genre_form_type
     - Additional information about [assigning a local/uncontrolled genre/form term to a MAP section](https://github.com/uwlib-mig/contentdm_maps/wiki/contentdm_maps_more#genre_form)
-    - The [genre_form attribute](https://github.com/uwlib-mig/contentdm_maps/wiki/schemasProject_more#attribute-genre_form) used in schemasProject/properties-files
 2. For additional information about cdmm:cdm_object_type see:
     - Element definition in contentdm_maps/xsd/[xml_maps.xsd](https://github.com/uwlib-mig/contentdm_maps/blob/main/xsd/xml_map.xsd) as map_structure_cdm_object_type_type
     - Additional information about [assigning a CONTENTdm object type to a MAP section](https://github.com/uwlib-mig/contentdm_maps/wiki/contentdm_maps_more#cdm_object_type)

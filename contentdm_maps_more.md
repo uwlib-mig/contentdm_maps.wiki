@@ -73,24 +73,49 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
     - Required delimiter between each p-number: '|'
 
 #### Select properties
+*contentdm_maps metadata guidance documents are structured around a set of selected 'properties' to be used to describe objects in the collection. Property data is stored at uwlib-mig/schemasProject and includes default and custom guidance for creating metadata for each 'property' (implemented as a field in the CONTENTdm collection), example values, and recommended field configurations for use in setting up and administering the CONTENTdm collection*
 
-- (...if you don't put a property in the list it won't appear in the map!!...)
+**To include properties for use within a collection, provide a list of XML property data files within the xml_map/properties element, using [xi:include elements](https://www.w3.org/TR/xinclude/#include_element), as in the following example:**
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<xml_map xmlns="https://uwlib-mig.github.io/contentdm_maps/xsd/"
+    xsi:schemaLocation="https://uwlib-mig.github.io/contentdm_maps/xsd/ 
+    https://uwlib-mig.github.io/contentdm_maps/xsd/xml_map.xsd"
+    xmlns:xi="http://www.w3.org/2001/XInclude" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <coll_alias>becker</coll_alias>
+    [...]
+    <properties>
+        <xi:include href="../../schemasProject/properties-files/title.xml"/>
+        <xi:include href="../../schemasProject/properties-files/titleNonLatin.xml"/>
+        <xi:include href="../../schemasProject/properties-files/author.xml"/>
+        <xi:include href="../../schemasProject/properties-files/contributor.xml"/>
+        <xi:include href="../../schemasProject/properties-files/photographer.xml"/>
+    </properties>
+</xml_map>
+```
 
 #### notes
-- Schema annotations in xsd/xml_maps.xsd provide some further informationi
-- XML documents in contentdm_maps/xml/ with file name `_[map name]-dd.xml` have not been updated to conform to xsd/xml_maps.xsd and function as described heree
+- Schema annotations in [xsd/xml_maps.xsd](https://github.com/uwlib-mig/contentdm_maps/blob/main/xsd/xml_map.xsd) provide some further information
+- ⚠ XML documents in contentdm_maps/xml/ with file name `_[map name]-dd.xml` have not been updated to conform to xsd/xml_maps.xsd and function as described here
 
 ### Reference tool - xsl/properties_in_xml_map.xsl
-*May be helpful when editing XML map `exclude_for_co`, `exclude_for_genre_form`, and `include_for_co_items` element values, see guidance for XML MAPs > `exclude_for_co`, `exclude_for_genre_form`, and `include_for_co_items` elements.*
+*This stylesheet may be helpful when editing XML map `exclude_for_co`, `exclude_for_genre_form`, and `include_for_co_items` element values, as it provides an easy-to-reference listing of properties included in a MAP along with uids/p-numbers.*
 
-- Configure transformation scenario (...)
-
+- Edit the top-level param $xml_map_filename in the stylesheet to select the XML MAP for which to display properties/uid p-numbers
+- Configure transformation scenario for xsl/properties_in_xml_map.xsl in Oxygen 'Edit scenario' as follows:
+    - XSLT > XML URL = `${currentFileURL}`
+    - XSLT > XSL URL = `${currentFileURL}`
+    - Output > Show in results view as > XML
+    
 ## xsl/xml_map_properties_files_to_html.xsl
 - This stylesheet includes 
     - xsl/functions.xsl
     - https://uwlib-cams.github.io/webviews/xsl/CC0-footer.xsl
     - https://uwlib-cams.github.io/webviews/xsl/index-backlink.xsl
-- - Configure transformation scenario for xsl/cdm_aliases_to_schema.xsl in Oxygen 'Edit scenario' as follows:
+- Configure transformation scenario for xsl/cdm_aliases_to_schema.xsl in Oxygen 'Edit scenario' as follows:
     - XSLT > XML URL = `${currentFileURL}`
     - XSLT > XSL URL = `${currentFileURL}`
     - Parameters > xml_map_filename = (filename of XML MAP for a given collection alias, including `.xml` file extension, for example, `becker.xml`)
+- This stylesheet transformation could also be invoked from the command line or from a script, passing in the xml_map filename as a parameter once, or iterating through a set of xml_map filenames
