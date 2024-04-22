@@ -43,7 +43,7 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
 
 ###### For sections with `cdm_object_type` = `standalone_item`
 
-**`exclude_for_genre_form`**
+`exclude_for_genre_form`  
 - Select, if any, properties which ***will not*** be used to describe this category, as in the following examples:
     - In MAPs with only one category, all properties have been selected for use with all resources and this element will not be needed
     - In maps with multiple categories, some properties may be needed for only some categories
@@ -56,7 +56,7 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
 
 ###### For sections with `cdm_object_type` = `compound_object`
 
-**`exclude_for_co`**  
+`exclude_for_co`  
 - Select, if any, properties which ***will not*** be used to describe compound objects in this category
 - Specify by 'p-number'
 - Order does not matter
@@ -65,7 +65,7 @@ Creating metadata guidance documents for publication at [uwlib-mig.github.io/con
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
 
-**`include_for_co_item`**  
+`include_for_co_item`  
 - Select the properties which ***will*** be used to describe the compound-object items in this category
 - Specify by 'p-number'
 - Order does not matter
