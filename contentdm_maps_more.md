@@ -50,7 +50,7 @@ exclude_for_genre_form
 - Select, if any, properties which ***will not*** be used to describe this category
     - In MAPs with only one category where properties have been selected for use with all resources, this element will not be needed
     - In maps with multiple categories, some properties may be needed for only some categories
-- Specify by 'p-number' - see schemasProject/properties-files > schemas:property/schemas:uid
+- Specify by 'p-number' to ***exclude*** - see schemasProject/properties-files > schemas:property/schemas:uid
 - Validation:
     - Required prefix for each p-number: '^'
     - Required suffix for each p-number: '$'
@@ -64,7 +64,7 @@ exclude_for_co
 ```
 
 - Select, if any, properties which ***will not*** be used to describe compound objects in this category
-- Specify by 'p-number' - see schemasProject/properties-files > schemas:property/schemas:uid
+- Specify by 'p-number' to ***exclude*** - see schemasProject/properties-files > schemas:property/schemas:uid
 - Order does not matter
 - Validation:
     - Required prefix for each p-number: '^'
@@ -77,14 +77,14 @@ include_for_co_items
 ```
 
 - Select the properties which ***will*** be used to describe the compound-object items in this category
-- Specify by 'p-number' - see schemasProject/properties-files > schemas:property/schemas:uid
+- Specify by 'p-number' to ***include*** - see schemasProject/properties-files > schemas:property/schemas:uid
 - Validation:
     - Required prefix for each p-number: '^'
     - Required suffix for each p-number: '$'
     - Required delimiter between each p-number: '|'
 
 #### Select properties
-*contentdm_maps metadata guidance documents are structured around a set of selected 'properties' to be used to describe objects in the collection. Property data is stored at uwlib-mig/schemasProject and includes default and custom guidance for creating metadata for each 'property' (implemented as a field in the CONTENTdm collection), example values, and recommended field configurations for use in setting up and administering the CONTENTdm collection*
+*contentdm_maps metadata guidance documents are structured around a set of selected 'properties' to be used to describe objects in the collection. Property data is stored at uwlib-mig/schemasProject and includes default and custom guidance for creating metadata for each 'property' (implemented as a field in the CONTENTdm collection), example values, and recommended field configurations for use in setting up and administering the CONTENTdm collection. Where updated or custom guidance is desired for creating metadata for a property (field) for a given collection, CONTENTdm object type, and/or genre/term categorization, this content must be tagged for output as described in [schemasProject_more](schemasProject_more).*
 
 **To include properties for use within a collection, provide a list of XML property data files within the xml_map/properties element, using [xi:include elements](https://www.w3.org/TR/xinclude/#include_element), as in the following example:**
 
