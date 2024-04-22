@@ -121,6 +121,8 @@ include_for_co_items
     - Output > Show in results view as > XML
     
 ## xsl/xml_map_properties_files_to_html.xsl
+*This stylesheet processes a completed XML MAP document, along with included schemasProject/properties-files data, to output and publish an HTML MAP metadata guidance document in the main branch html/ directory of the contentdm_maps repository using [GitHub pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).*
+
 - This stylesheet includes 
     - xsl/functions.xsl
     - https://uwlib-cams.github.io/webviews/xsl/CC0-footer.xsl
