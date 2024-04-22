@@ -1,7 +1,8 @@
 # more notes: schemasProject
 🚧🚧🚧
 
-The schemasProject and contentdm_maps repositories must be placed within the same directory in your filesystem.
+**NOTE** ⚠  
+*The schemasProject and contentdm_maps repositories must be placed within the same directory in your filesystem*  
 ```
 | ...
 | schemasProject/
