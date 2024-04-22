@@ -30,7 +30,7 @@
 | item | For describing metadata-creation for compound-object items |
 | agnostic | ⚠ Do not use; not used in current HTML MAP publishing workflow |
 
-*See also definition of `xs:simpleType name="cdm_object_type_type` in [schemasProject/xsd/properties_files.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/properties_files.xsd)*
+*See also definition of xs:simpleType name="cdm_object_type_type" in [schemasProject/xsd/properties_files.xsd](https://github.com/uwlib-mig/schemasProject/blob/main/xsd/properties_files.xsd)*
 
 ### attribute `dd`
 - Assign content for describing metadata creation for a particular collection
