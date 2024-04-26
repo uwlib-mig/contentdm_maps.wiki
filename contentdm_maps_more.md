@@ -132,3 +132,7 @@ include_for_co_items
     - XSLT > XSL URL = `${currentFileURL}`
     - Parameters > xml_map_filename = (filename of XML MAP for a given collection alias, including `.xml` file extension, for example, `becker.xml`)
 - This stylesheet transformation could also be invoked from the command line or from a script, passing in the xml_map filename as a parameter once, or iterating through a set of xml_map filenames
+
+## contentdm_maps/index.html
+- The contentdm_maps index (access at https://uwlib-mig.github.io/contentdm_maps/) is currently updated manually--there is no automated workflow to update/publish the page.
+- For more information about index.html pages for various uwlib-cams and uwlib-mig repos where GitHub pages is used, see [What is in webviews??](https://github.com/uwlib-cams/webviews/discussions/16); GitHub Docs also [provides useful information about GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
